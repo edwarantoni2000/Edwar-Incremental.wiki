@@ -81,7 +81,7 @@ Solusi yang dipilih dan alasannya
 Mengimplementasikan script penambahan coin secara otomatis saat game berjalan lebih dipilih agar tidak terjadinya penumpukan coin padahal game tidak dimainkan.
 4	Technical Design
 4.1	Class Diagram
- ![Webp net-resizeimage](https://user-images.githubusercontent.com/28188477/136589511-123503a4-1a1e-4baf-90bc-623576f7c0d6.png)
+ ![Class](https://user-images.githubusercontent.com/28188477/136589838-e142ef33-0c1b-4f01-a242-cf879a3af0b6.jpg)
 
 
 
