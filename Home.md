@@ -87,7 +87,6 @@ Mengimplementasikan script penambahan coin secara otomatis saat game berjalan le
 
 
 4.2	Activity Diagram
-![Activity Diagram](https://user-images.githubusercontent.com/28188477/136589081-715da895-5ce4-465a-9638-8d352cf9e1c4.png)
 ![Activity](https://user-images.githubusercontent.com/28188477/136590041-00cc7a04-d640-4f0b-a6bb-4e3dfe6cc1cf.jpg)
 
 5	Administrative Data
