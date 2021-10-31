@@ -97,26 +97,15 @@ Mengimplementasikan script penambahan coin secara otomatis saat game berjalan le
 ![Activity](https://user-images.githubusercontent.com/28188477/139590374-44eaa0bc-6716-46c4-a338-2f164f3daf07.jpg)
 
 ## 5. Administrative Data
-### 5.1. Server
-* Item	Value	Note
-* Host IP		
-* Domain name		
-* Username		
-* Password		
-## 5.2. Database
-* Item	Value	Note
-* Host IP		
-* Domain name		
-* Server username		
-* Sserver password		
-* DB username		
-* DB password		
-## 5.3. Other
-* Item	Value	Note
-* Google store account		
-* Apple developer id		
-* Username		
-* Password		
+### 5.1. Firebase
+* Project name : Edwar - Incremental Game
+* Project ID : edwar---incremental-game
+* Project number : 283187064232
+* Default GCP resource location : nam5 (us-central) 
+* Public-facing name : project-283187064232
+* App ID : 1:283187064232:android:5e670bc9d46cd3256f419d
+* App nickname : Edwar - Incremental Game
+* Package name : com.edwar.incremental
 
 ## 6. Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
