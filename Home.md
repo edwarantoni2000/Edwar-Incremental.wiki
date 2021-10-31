@@ -12,11 +12,11 @@ Time-Ver-Author-Changes/improvement
 
 
 
-1	Introduction
+# 1. Introduction
 Tap Office – Idle Clicker Game merupakan idle game dimana terdapat coin yang dapat di tap untuk mendapatkan coin kemudian coin digunakan untuk naik ke jabatan yang lebih tinggi serta koin yang didapatkan akan lebih tinggi.
 
 
-1.1	Purpose & Objective
+## 1.1 Purpose & Objective
 Tap Office – Idle Clicker ditargetkan kepada orang yang menyukai Idle Game untuk mengisi sela-sela waktu luang.
 Target utama dalam Game ini ialah menjadi Kepala dinas dengan pendapatan yang tinggi. Dapatkan coin dengan cara di tap dan secara otomatis
 
