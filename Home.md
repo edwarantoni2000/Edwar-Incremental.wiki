@@ -29,14 +29,14 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 
 
 
-##2. Technical Overview
+## 2. Technical Overview
 
 ### 2.1. Target System Requirements
 Platform/OS: Android 4.1 API level 16
 RAM: 512MB
 
 
-###2.2. Tools Used
+### 2.2. Tools Used
 Users	Tool	Use
 prog	Android SDK	Android 9 (API level 28)
 prog	Unity	Ver 2018.3.3f1 (64-bit)
@@ -46,12 +46,12 @@ prog	Unity	Ver 2018.3.3f1 (64-bit)
 Game ini akan dibuat dengan menggunakan Unity2D game engine. 
 
 
-###2.4. File Format
+### 2.4. File Format
 Assets	.pngE	Image used in gameon
 Code script	.cs	Game script
 		
 
-###2.5. Technical Code
+### 2.5. Technical Code
 
 2.5.1	Technical specification
 Platform:	Android Mobile cription
