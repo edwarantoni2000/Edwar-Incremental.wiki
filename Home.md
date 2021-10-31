@@ -20,7 +20,7 @@ Tap Office – Idle Clicker ditargetkan kepada orang yang menyukai Idle Game unt
 Target utama dalam Game ini ialah menjadi Kepala dinas dengan pendapatan yang tinggi. Dapatkan coin dengan cara di tap dan secara otomatis
 
 
-###1.2 Project Scope
+### 1.2 Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut:
 * Coin yang dapat di tap untuk mendapatkan coin
 * Mendapatkan Coin secara otomatis berdasarkan waktu
