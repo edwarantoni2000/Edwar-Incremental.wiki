@@ -47,8 +47,7 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine.
 
 
 ### 2.4. File Format
-Assets	.pngE	Image used in gameon
-Code script	.cs	Game script
+Assets	.png Image used in game on Code script	.cs	Game script
 		
 
 ### 2.5. Technical Code
@@ -60,9 +59,9 @@ Programming language:	C#
 
 
 
-3	Technical Feature
+## 3. Technical Feature
 
-3.1	Tap to Get Coin
+### 3.1. Tap to Get Coin
 Penjelasan fitur dan problem yang dihadapi, dan solusinya
 
 Pada Game terdapat Tap Area dimana terdapat Koin dan koin akan didapat saat tap di tap area.
@@ -76,7 +75,7 @@ Solusi yang dipilih dan alasannya
 
 Membuat Tap area akan lebih dibutuhkan karena player idle game biasanya lebih bermain dengan melakukan tap secara acak tanpa perlu terlalu fokus pada game yang dimainkan.
 
-3.2	Get Coin Automatic
+### 3.2. Get Coin Automatic
 Penjelasan fitur dan problem yang dihadapi, dan solusinya
 
 Pada Game terdapat waktu yang akan menambahkan koin secara otomatis.
@@ -90,42 +89,39 @@ Mengimplementasikan script penambahan coin secara otomatis setiap saat bahkan sa
 Solusi yang dipilih dan alasannya
 
 Mengimplementasikan script penambahan coin secara otomatis saat game berjalan lebih dipilih agar tidak terjadinya penumpukan coin padahal game tidak dimainkan.
-4	Technical Design
-4.1	Class Diagram
+## 4. Technical Design
+### 4.1. Class Diagram
  ![Class](https://user-images.githubusercontent.com/28188477/136589838-e142ef33-0c1b-4f01-a242-cf879a3af0b6.jpg)
 
-
-
-
-4.2	Activity Diagram
+## 4.2.Activity Diagram
 ![Activity](https://user-images.githubusercontent.com/28188477/136590041-00cc7a04-d640-4f0b-a6bb-4e3dfe6cc1cf.jpg)
 
-5	Administrative Data
-5.1	Server
-Item	Value	Note
-Host IP		
-Domain name		
-Username		
-Password		
-5.2	Database
-Item	Value	Note
-Host IP		
-Domain name		
-Server username		
-Sserver password		
-DB username		
-DB password		
-5.3	Other
-Item	Value	Note
-Google store account		
-Apple developer id		
-Username		
-Password		
+## 5. Administrative Data
+### 5.1. Server
+* Item	Value	Note
+* Host IP		
+* Domain name		
+* Username		
+* Password		
+## 5.2. Database
+* Item	Value	Note
+* Host IP		
+* Domain name		
+* Server username		
+* Sserver password		
+* DB username		
+* DB password		
+## 5.3. Other
+* Item	Value	Note
+* Google store account		
+* Apple developer id		
+* Username		
+* Password		
 
-6	Reusable Codes
+## 6. Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
 
 
-7	Other Notes
+## 7. Other Notes
 Notes lain yang perlu dicatat dalam project yang ada.
 
