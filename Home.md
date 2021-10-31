@@ -5,8 +5,8 @@ Technical Design Document
 Content version history
 
 Time-Ver-Author-Changes/improvement
-1. 09-09-2019	0.0	Febrina	Initial Document
-2. 09-09-2019	0.1	Edwar	Penambahan fitur: Boost Coin selama 5 detik
+1. 09-09-2019-0.0-Febrina-Initial Document
+2. 09-09-2019-0.1-Edwar-Penambahan fitur: Boost Coin selama 5 detik
 			
 
 
