@@ -1,5 +1,4 @@
 # Technical Design Document
----
  [Tap Office – Idle Clicker Game]
 
 Content version history
