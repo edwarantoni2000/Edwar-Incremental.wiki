@@ -1,6 +1,7 @@
 Technical Design Document
 ---
  [Tap Office – Idle Clicker Game]
+
 Content version history
 Time	Ver	Author	Changes/improvement
 1. 09-09-2019	0.0	Febrina	Initial Document
