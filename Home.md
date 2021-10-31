@@ -1,18 +1,9 @@
 Technical Design Document
 ----------------------------------
  [Tap Office – Idle Clicker Game]
-
-
-
- 
-***
-
 Content version history
-----------------------------------
 Time	Ver	Author	Changes/improvement
-----------------------------------
 09-09-2019	0.0	Febrina	Initial Document
-----------------------------------
 09-09-2019	0.1	Edwar	Penambahan fitur: Boost Coin selama 5 detik
 			
 
