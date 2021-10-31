@@ -1,4 +1,5 @@
 Technical Design Document
+
  [Tap Office – Idle Clicker Game]
 
 
@@ -6,7 +7,9 @@ Technical Design Document
 Content version history
 
 Time	Ver	Author	Changes/improvement
+
 09-09-2019	0.0	Febrina	Initial Document
+
 09-09-2019	0.1	Edwar	Penambahan fitur: Boost Coin selama 5 detik
 			
 
@@ -23,6 +26,7 @@ Target utama dalam Game ini ialah menjadi Kepala dinas dengan pendapatan yang ti
 
 1.2	Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut:
+
 •	Coin yang dapat di tap untuk mendapatkan coin
 
 •	Mendapatkan Coin secara otomatis berdasarkan waktu
