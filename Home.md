@@ -3,6 +3,7 @@ Technical Design Document
  [Tap Office – Idle Clicker Game]
 
 
+
  
 Content version history
 
@@ -19,6 +20,7 @@ Time	Ver	Author	Changes/improvement
 1	Introduction
 Tap Office – Idle Clicker Game merupakan idle game dimana terdapat coin yang dapat di tap untuk mendapatkan coin kemudian coin digunakan untuk naik ke jabatan yang lebih tinggi serta koin yang didapatkan akan lebih tinggi.
 
+
 1.1	Purpose & Objective
 Tap Office – Idle Clicker ditargetkan kepada orang yang menyukai Idle Game untuk mengisi sela-sela waktu luang.
 Target utama dalam Game ini ialah menjadi Kepala dinas dengan pendapatan yang tinggi. Dapatkan coin dengan cara di tap dan secara otomatis
@@ -34,16 +36,24 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 •	Jabatan untuk upgrade jumlah coin yang akan didapat.
 
 
+
+
 2	Technical Overview
+
 2.1	Target System Requirements
 Platform/OS: Android 4.1 API level 16
 RAM: 512MB
+
+
 2.2	Tools Used
 Users	Tool	Use
 prog	Android SDK	Android 9 (API level 28)
 prog	Unity	Ver 2018.3.3f1 (64-bit)
+
+
 2.3	Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine. 
+
 
 2.4	File Format
 Assets	.pngE	Image used in gameon
@@ -51,12 +61,16 @@ Code script	.cs	Game script
 		
 
 2.5	Technical Code
+
 2.5.1	Technical specification
 Platform:	Android Mobile cription
 Programming language:	C#
 	
 
+
+
 3	Technical Feature
+
 3.1	Tap to Get Coin
 Penjelasan fitur dan problem yang dihadapi, dan solusinya
 
