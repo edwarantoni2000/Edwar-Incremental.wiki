@@ -24,7 +24,9 @@ Target utama dalam Game ini ialah menjadi Kepala dinas dengan pendapatan yang ti
 1.2	Project Scope
 Pada game ini akan diimplementasikan fitur-fitur berikut:
 •	Coin yang dapat di tap untuk mendapatkan coin
+
 •	Mendapatkan Coin secara otomatis berdasarkan waktu
+
 •	Jabatan untuk upgrade jumlah coin yang akan didapat.
 
 
